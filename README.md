@@ -38,7 +38,7 @@ Student-Grade-Management/
 
 ## 5. Requirements
 
-- Python 3.12+
+- Test environment：Python 3.12.8
 
 ## 6. How to Run
 
