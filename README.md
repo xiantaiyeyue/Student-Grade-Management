@@ -9,12 +9,20 @@ modular programming, and Git version control.
 
 ## 2. Features
 
-- Student grade management
-- Input validation
-- Grade sorting
-- Empty list handling
+- Show menu
+- Check the student list
+- Add student information
+- Change student grades
+- Delete student information
+- Find the highest and lowest scores
+- Sort by grades in descending order
 
-## 3. Project Structure
+## 3. Input Rules and Restrictions
+
+The name can only be letters, integers from 0–100, or type 'esc' to cancel.
+The data currently doesn't support persistence.
+
+## 4. Project Structure
 
 ```text
 Student-Grade-Management/
@@ -28,11 +36,11 @@ Student-Grade-Management/
 - `grade_tools.py`: Contains core functions.
 - `README.md`: Project documentation.
 
-## 4. Requirements
+## 5. Requirements
 
 - Python 3.12+
 
-## 5. How to Run
+## 6. How to Run
 
 Run the following command:
 
